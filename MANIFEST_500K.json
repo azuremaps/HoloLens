@@ -1,0 +1,5 @@
+{
+  "generated_assertion_lines": 500000,
+  "generated_test_files": 20,
+  "description": "500k deterministic test assertions, not 500k functional platform implementation lines"
+}
